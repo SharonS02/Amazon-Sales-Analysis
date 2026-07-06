@@ -1,0 +1,57 @@
+Amazon Sales Analysis
+ Project Overview
+This project analyzes Amazon sales data to uncover trends in revenue, customer purchasing behavior, and product performance. Using Python for data cleaning and exploratory analysis, and Power BI for visualization, the project transforms raw sales data into actionable business insights through an interactive dashboard.
+________________________________________
+ Business Problem
+Organizations often struggle to identify:
+•	Top-performing products and categories
+•	Seasonal sales trends
+•	Customer purchasing patterns
+•	Key performance indicators (KPIs) for business growth
+This project addresses these challenges by providing a data-driven dashboard that supports informed business decisions.
+________________________________________
+ Tools & Technologies
+•	Python
+•	Pandas
+•	NumPy
+•	Matplotlib
+•	SQL
+•	Power BI
+•	Microsoft Excel
+________________________________________
+ Dataset
+The dataset contains Amazon sales transaction records, including:
+•	Order Date
+•	Product Category
+•	Product Name
+•	Sales
+•	Quantity
+•	Profit
+•	Customer Information
+•	Region
+________________________________________
+ Project Workflow
+1.	Data Collection
+2.	Data Cleaning and Preprocessing
+3.	Exploratory Data Analysis (EDA)
+4.	Feature Engineering
+5.	Data Visualization
+6.	Interactive Dashboard Development
+7.	Business Insights and Recommendations
+________________________________________
+ Dashboard KPIs
+•	Total Sales
+•	Total Profit
+•	Total Orders
+•	Average Order Value
+•	Top-Selling Categories
+•	Monthly Sales Trend
+•	Regional Sales Performance
+•	Product Performance
+________________________________________
+ Key Insights
+•	Identified the highest revenue-generating product categories.
+•	Analyzed monthly sales trends to identify seasonal demand.
+•	Compared regional sales performance to highlight growth opportunities.
+•	Built an interactive dashboard that enables users to filter data by category, region, and time period.
+•	Automated reporting through Power BI, reducing manual analysis effort.
